@@ -16,6 +16,12 @@ type Type int
     * gbob 사용하면 Go끼리 잘 받음. 다른 언어에서 문제 생김
     * 다른 언어와 테스트 가능한지 확인하는 방법
 
+# Naming
+ * enum
+   * enum_xxx
+ * message
+   * msg_xxxxx
+
 # Go Comment
  * 파일 시작
 ```golang
