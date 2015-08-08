@@ -1,6 +1,8 @@
 # 2종류
  * Enum
     * const 사용하기
+    * header 파일이라 어떻게 go에서 풀어낼 수 있을까?
+
 ```golang
 type Type int
 
